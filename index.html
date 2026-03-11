@@ -13,8 +13,8 @@
       }
 
       body {
-        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        font-family: Arial, sans-serif;
+        background: white;
         min-height: 100vh;
         padding: 20px;
       }
@@ -30,24 +30,24 @@
       h1 {
         grid-column: 1 / -1;
         text-align: center;
-        color: white;
+        color: black;
         margin-bottom: 20px;
-        font-size: 2.5em;
-        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        font-size: 2em;
+        border-bottom: 2px solid black;
+        padding-bottom: 10px;
       }
 
       /* Products Section */
       .products-section {
         background: white;
-        border-radius: 15px;
-        padding: 25px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        border: 1px solid black;
+        padding: 20px;
       }
 
       .products-section h2 {
-        color: #667eea;
+        color: black;
         margin-bottom: 20px;
-        border-bottom: 3px solid #667eea;
+        border-bottom: 1px solid black;
         padding-bottom: 10px;
       }
 
@@ -58,72 +58,44 @@
       }
 
       .product-card {
-        border: 2px solid #e0e0e0;
-        border-radius: 10px;
-        padding: 20px;
-        text-align: center;
-        transition:
-          transform 0.3s,
-          box-shadow 0.3s;
-        background: #f9f9f9;
-      }
-
-      .product-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
-      }
-
-      .product-card img {
-        width: 100%;
-        height: 150px;
-        object-fit: cover;
-        border-radius: 8px;
-        margin-bottom: 15px;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: 1px solid black;
+        padding: 15px;
+        text-align: left;
+        background: white;
       }
 
       .product-name {
-        font-size: 1.2em;
+        font-size: 1.1em;
         font-weight: bold;
-        color: #333;
-        margin-bottom: 10px;
+        color: black;
+        margin-bottom: 8px;
       }
 
       .product-price {
-        font-size: 1.3em;
-        color: #667eea;
-        font-weight: bold;
-        margin-bottom: 15px;
+        font-size: 1em;
+        color: black;
+        margin-bottom: 10px;
       }
 
       .btn-add-to-cart {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        color: white;
-        border: none;
-        padding: 12px 25px;
-        border-radius: 25px;
+        background: white;
+        color: black;
+        border: 1px solid black;
+        padding: 8px 15px;
         cursor: pointer;
-        font-size: 1em;
-        font-weight: bold;
-        transition: all 0.3s;
-        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        font-size: 0.9em;
       }
 
       .btn-add-to-cart:hover {
-        transform: scale(1.05);
-        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
-      }
-
-      .btn-add-to-cart:active {
-        transform: scale(0.98);
+        background: black;
+        color: white;
       }
 
       /* Cart Sidebar */
       .cart-sidebar {
         background: white;
-        border-radius: 15px;
-        padding: 25px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        border: 1px solid black;
+        padding: 20px;
         position: sticky;
         top: 20px;
         max-height: calc(100vh - 40px);
@@ -131,9 +103,9 @@
       }
 
       .cart-sidebar h2 {
-        color: #667eea;
+        color: black;
         margin-bottom: 20px;
-        border-bottom: 3px solid #667eea;
+        border-bottom: 1px solid black;
         padding-bottom: 10px;
         display: flex;
         justify-content: space-between;
@@ -141,15 +113,15 @@
       }
 
       .cart-count {
-        background: #667eea;
+        background: black;
         color: white;
-        border-radius: 50%;
-        width: 30px;
-        height: 30px;
+        border: 1px solid black;
+        width: 25px;
+        height: 25px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-size: 0.9em;
+        font-size: 0.85em;
       }
 
       .cart-items {
@@ -157,12 +129,10 @@
       }
 
       .cart-item {
-        border: 2px solid #e0e0e0;
-        border-radius: 10px;
-        padding: 15px;
-        margin-bottom: 15px;
-        background: #f9f9f9;
-        position: relative;
+        border: 1px solid black;
+        padding: 10px;
+        margin-bottom: 10px;
+        background: white;
       }
 
       .cart-item-header {
@@ -174,13 +144,12 @@
 
       .cart-item-name {
         font-weight: bold;
-        color: #333;
-        font-size: 1.1em;
+        color: black;
+        font-size: 1em;
       }
 
       .cart-item-price {
-        color: #667eea;
-        font-weight: bold;
+        color: black;
       }
 
       .cart-item-controls {
@@ -197,87 +166,72 @@
       }
 
       .qty-btn {
-        background: #667eea;
-        color: white;
-        border: none;
-        width: 30px;
-        height: 30px;
-        border-radius: 5px;
+        background: white;
+        color: black;
+        border: 1px solid black;
+        width: 25px;
+        height: 25px;
         cursor: pointer;
-        font-size: 1.2em;
-        transition: all 0.3s;
+        font-size: 1em;
       }
 
       .qty-btn:hover {
-        background: #764ba2;
-        transform: scale(1.1);
+        background: black;
+        color: white;
       }
 
       .quantity-input {
-        width: 50px;
+        width: 40px;
         text-align: center;
-        border: 2px solid #667eea;
-        border-radius: 5px;
-        padding: 5px;
-        font-weight: bold;
+        border: 1px solid black;
+        padding: 3px;
       }
 
       .btn-remove {
-        background: #ff4757;
-        color: white;
-        border: none;
-        padding: 8px 15px;
-        border-radius: 20px;
+        background: white;
+        color: black;
+        border: 1px solid black;
+        padding: 5px 10px;
         cursor: pointer;
-        font-size: 0.9em;
-        transition: all 0.3s;
+        font-size: 0.85em;
       }
 
       .btn-remove:hover {
-        background: #ff3838;
-        transform: scale(1.05);
+        background: black;
+        color: white;
       }
 
       .cart-item-subtotal {
         text-align: right;
-        margin-top: 10px;
-        color: #666;
+        margin-top: 8px;
+        color: black;
         font-size: 0.9em;
       }
 
-      .cart-item-subtotal strong {
-        color: #333;
-        font-size: 1.1em;
-      }
-
       .cart-total {
-        border-top: 3px solid #667eea;
+        border-top: 2px solid black;
         padding-top: 15px;
-        margin-top: 20px;
+        margin-top: 15px;
       }
 
       .cart-total h3 {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        color: #333;
-        font-size: 1.5em;
+        color: black;
+        font-size: 1.2em;
       }
 
       .total-amount {
-        color: #667eea;
+        color: black;
       }
 
       .empty-cart-message {
         text-align: center;
-        padding: 40px 20px;
-        color: #999;
-        font-size: 1.2em;
-      }
-
-      .empty-cart-icon {
-        font-size: 4em;
-        margin-bottom: 15px;
+        padding: 30px 20px;
+        color: black;
+        font-size: 1em;
+        border: 1px solid black;
       }
 
       /* Animation classes */
@@ -298,27 +252,23 @@
 
       .btn-checkout {
         width: 100%;
-        background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+        background: black;
         color: white;
-        border: none;
-        padding: 15px;
-        border-radius: 10px;
+        border: 1px solid black;
+        padding: 12px;
         cursor: pointer;
-        font-size: 1.1em;
-        font-weight: bold;
+        font-size: 1em;
         margin-top: 15px;
-        transition: all 0.3s;
       }
 
       .btn-checkout:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+        background: white;
+        color: black;
       }
 
       .btn-checkout:disabled {
         background: #ccc;
         cursor: not-allowed;
-        transform: none;
       }
 
       /* Responsive Design */
@@ -340,18 +290,14 @@
   </head>
   <body>
     <div class="container">
-      <h1>🛒 Smart Shopping Cart</h1>
+      <h1>Smart Shopping Cart</h1>
 
       <!-- Products Section -->
       <div class="products-section">
-        <h2>🏪 Available Products</h2>
+        <h2>Available Products</h2>
         <div class="products-grid">
           <!-- Product 1 -->
           <div class="product-card">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23667eea' width='100' height='100'/%3E%3Ctext x='50' y='50' font-size='40' text-anchor='middle' dy='.3em' fill='white'%3E💻%3C/text%3E%3C/svg%3E"
-              alt="Laptop"
-            />
             <div class="product-name">Laptop Pro</div>
             <div class="product-price">$999.99</div>
             <button
@@ -366,10 +312,6 @@
 
           <!-- Product 2 -->
           <div class="product-card">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23764ba2' width='100' height='100'/%3E%3Ctext x='50' y='50' font-size='40' text-anchor='middle' dy='.3em' fill='white'%3E📱%3C/text%3E%3C/svg%3E"
-              alt="Smartphone"
-            />
             <div class="product-name">Smartphone X</div>
             <div class="product-price">$699.99</div>
             <button
@@ -384,10 +326,6 @@
 
           <!-- Product 3 -->
           <div class="product-card">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23667eea' width='100' height='100'/%3E%3Ctext x='50' y='50' font-size='40' text-anchor='middle' dy='.3em' fill='white'%3E🎧%3C/text%3E%3C/svg%3E"
-              alt="Headphones"
-            />
             <div class="product-name">Wireless Headphones</div>
             <div class="product-price">$199.99</div>
             <button
@@ -402,10 +340,6 @@
 
           <!-- Product 4 -->
           <div class="product-card">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23764ba2' width='100' height='100'/%3E%3Ctext x='50' y='50' font-size='40' text-anchor='middle' dy='.3em' fill='white'%3E⌨️%3C/text%3E%3C/svg%3E"
-              alt="Keyboard"
-            />
             <div class="product-name">Mechanical Keyboard</div>
             <div class="product-price">$149.99</div>
             <button
@@ -420,10 +354,6 @@
 
           <!-- Product 5 -->
           <div class="product-card">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23667eea' width='100' height='100'/%3E%3Ctext x='50' y='50' font-size='40' text-anchor='middle' dy='.3em' fill='white'%3E🖱️%3C/text%3E%3C/svg%3E"
-              alt="Mouse"
-            />
             <div class="product-name">Gaming Mouse</div>
             <div class="product-price">$79.99</div>
             <button
@@ -438,10 +368,6 @@
 
           <!-- Product 6 -->
           <div class="product-card">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23764ba2' width='100' height='100'/%3E%3Ctext x='50' y='50' font-size='40' text-anchor='middle' dy='.3em' fill='white'%3E🖥️%3C/text%3E%3C/svg%3E"
-              alt="Monitor"
-            />
             <div class="product-name">4K Monitor</div>
             <div class="product-price">$449.99</div>
             <button
@@ -463,10 +389,7 @@
           <span class="cart-count">0</span>
         </h2>
         <div class="cart-items" id="cartItems">
-          <div class="empty-cart-message">
-            <div class="empty-cart-icon">🛒</div>
-            <div>Your cart is empty</div>
-          </div>
+          <div class="empty-cart-message">Cart is empty</div>
         </div>
         <div class="cart-total" style="display: none">
           <h3>
@@ -508,10 +431,10 @@
           }
 
           // Visual feedback on button
-          button.text("Added! ✓").css("background", "#2ecc71");
+          button.text("Added");
 
           setTimeout(function () {
-            button.text("Add to Cart").css("background", "");
+            button.text("Add to Cart");
           }, 1000);
 
           updateCartDisplay();
